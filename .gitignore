@@ -1,0 +1,9 @@
+# 원 자료와 모의자료는 저장소에 올리지 않는다
+data/*.csv
+!data/item_text_template.csv
+# 분석 결과 (모형 캐시 포함, 용량이 큼)
+output/
+output_test/
+.Rhistory
+.RData
+.Rproj.user/
