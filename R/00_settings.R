@@ -231,7 +231,7 @@ RUN_SENSITIVITY <- list(
   complete_case  = FALSE,  # 완전응답 사례
   numeric        = FALSE,  # 구적점·초기값·허용오차 변경 (EST_SENSITIVITY)
   nonnormal      = FALSE,  # 비정규 잠재분포 (Davidian curve)
-  prior          = FALSE,  # 약한 사전분포 + 전체 12문항
+  prior          = FALSE,  # 약한 사전분포 (주 분석 문항; 빈 범주 문항은 mirt가 허용하지 않음)
   bifactor       = FALSE   # 하위요인 bifactor NRM
 )
 DAVIDIAN_DEGREE <- 4                 # 비정규 잠재분포의 Davidian curve 차수
